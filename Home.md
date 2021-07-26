@@ -1,6 +1,10 @@
 # Dune!
 
-## Requests
+## Feature list of Postman
+
+(checked items- features in Dune)
+
+### Requests
 
 - [x]  Create and send REST requests
 - [ ]  Create and send SOAP or GraphQL requests
@@ -23,7 +27,7 @@
 - [ ]  Save requests to a collection
 - [ ]  Add markdown descriptions
 
-## Responses
+### Responses
 
 - [x]  View status code, response size, and response time
 - [x]  View response headers
@@ -52,12 +56,12 @@
     - [x]  Environments are a set of key/value pairs for different setups
 
 - [ ]  Set, retrieve, and clear variable values with scripts in the Postman Sandbox
-- [ ]  Session variables keep sensitive information local to your machine
+- [x]  Session variables keep sensitive information local to your machine (Dune: everything is local to your machine)
 - [ ]  Use dynamic variables insert dummy data
 - [ ]  Share environments to multiple workspaces
 - [ ]  Export global variables as JSONs  
 
-## Scripts and the Postman Sandbox
+### Scripts and the Postman Sandbox
 
 - [ ]  Write scripts at collection, folder or request level
 - [ ]  Write pre-request scripts to execute before the request
@@ -69,7 +73,7 @@
 - [ ]  Write test suites in JavaScript
 - [ ]  Insert preset test and pre-request scripts in Sandbox
 
-## Collaboration
+### Collaboration
 
 - [ ]  Create unlimited personal or team workspaces
 - [ ]  Create private workspaces (Enterprise only)
@@ -82,7 +86,7 @@
 - [ ]  Tag users in comments
 - [ ]  Get notified when you’re invited to a workspace or tagged in a comment
 
-## Collections
+### Collections
 
 - [ ]  Collections are executable API descriptions
 - [ ]  Organize and keep track of related requests
@@ -103,7 +107,7 @@
 - [ ]  Add collection-level variables
 - [ ]  Share collection to workspace
 
-## Monitoring
+### Monitoring
 
 - [ ]  Schedule and run a monitor
 - [ ]  Use environments with monitors
@@ -121,7 +125,7 @@
 - [ ]  View monitor usage details
 - [ ]  Add monitoring blocks
 
-## API Platform
+### API Platform
 
 - [ ]  Schema support for OpenAPI, RAML, and GraphQL
 - [ ]  Store, edit, and manage schema directly in Postman
@@ -131,14 +135,14 @@
 - [ ]  Link documentation to API
 - [ ]  Check API's performance, behavior, and response time with monitors
 
-## Mock Server
+### Mock Server
 
 - [ ]  Simulate API endpoints with mock server
 - [ ]  Create and save examples for the mock server to return
 - [ ]  Create private mock servers
 - [ ]  Run mock server from a static IP (Enterprise only)
 
-## Documentation
+### Documentation
 
 - [ ]  Write markdown descriptions at request, folder, or collection level
 - [ ]  Create private or public documentation
@@ -156,7 +160,7 @@
 - [ ]  Publish to API Network
 - [ ]  Publish as a template
 
-## Manage Team
+### Manage Team
 
 - [ ]  Join a team
 - [ ]  Create a team
