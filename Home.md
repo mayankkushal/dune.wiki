@@ -8,7 +8,7 @@
 - [x]  Select method
 - [ ]  Create and save custom method
 - [x]  Edit request headers
-- [x]  Save preset headers
+- [ ]  Save preset headers
 - [ ]  Manage cookies associated with various domains
 - [x]  Send raw data in request body
 - [ ]  Send multipart/form-data, url encoded, binary in request body
