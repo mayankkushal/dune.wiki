@@ -22,7 +22,6 @@
 - [x]  Create and set variables at multiple scopes:
 
     - [x]  Global variables reuse values at workspace level
-    - [x]  Collection variables set values at the collection level
     - [x]  Environments are a set of key/value pairs for different setups
 
 - [x]  Session variables keep sensitive information local to your machine (Dune: everything is local to your machine)
